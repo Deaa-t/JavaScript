@@ -6,4 +6,6 @@ console.log(typeof parsedNumber);
 if (Number.isNaN(parsedNumber)) {
     console.log("The value you entered is not a number. Please enter a valid number.");
 
+} else {
+    console.log(`${parsedNumber}`);
 }
